@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Primitive Recipes</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <header>
+          <small>JSON &nbsp; / &nbsp; 3D VIEWER</small>
+          <h1>Primitive Recipes</h1>
+        </header>
+        <div id="stage"></div>
+        <output id="status" aria-live="polite"></output>
+      </section>
+      <aside>
+        <label
+          >Example<select id="example">
+            <option value="beacon">Beacon</option>
+            <option value="orrery">Orrery</option>
+          </select></label
+        >
+        <label
+          >Scene JSON<textarea
+            rows="14"
+            id="source"
+            spellcheck="false"
+            maxlength="128000"
+          ></textarea>
+        </label>
+        <button id="render">Render scene</button
+        ><button id="reset">Reset view</button>
+        <p>
+          Drag to orbit. Scroll to zoom. Try changing a color or a radius, then
+          render again.
+        </p>
+      </aside>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

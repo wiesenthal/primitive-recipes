@@ -1,0 +1,23 @@
+{
+  "name": "primitive-recipes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "python3 -B -m unittest discover -s tests && npm run build && node tests/browser.js"
+  },
+  "devDependencies": {
+    "vite": "8.3.8",
+    "@playwright/test": "1.65.1"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
